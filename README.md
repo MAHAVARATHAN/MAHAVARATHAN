@@ -1,7 +1,7 @@
 ## Hi there 👋 I'm Maha Lakshmi
 
 # 💫 About Me:
-🔭 I'm currently pursuing a bachelor's degree in *Cyber security*<br><br>🤝 Lets create a something powerful together<br><br>🌱 Levelling up my skills in Netwo , Cloud computing , Hacking etc..<br><br>💬 Passionate about tech , learning , and creating solutions<br><br>⚡ Hacking minds , not machines
+🔭 I'm currently pursuing a bachelor's degree in *Cyber Security*<br><br>🤝 Passionate about Securing Systems<br><br>🌱 Levelling up my skills in Networking , Cloud computing , Hacking etc..<br><br>💬 Passionate about tech , learning , and creating solutions<br><br>⚡ Hacking minds , not machines
 
 ---
 
@@ -20,8 +20,6 @@
  ~ Figmaa - Editingwork
 
  ~ ScriptWriting - Writing an script for an event
-
- ~ Kalilinux
 
  ~ Emcee
 
